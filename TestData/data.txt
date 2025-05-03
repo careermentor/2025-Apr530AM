@@ -1,5 +1,2 @@
-Whenever we want to read/write data from/to file 
-using java programming concept is called File Handling.
-With file handling we can read/write all files which can open in simple notepad.
-browser=chrome
-url=facebook.com
+#CareerGrowth #LevelUpYourLife #GrowthMindset #BetOnYourself #ComfortZoneChallenge
+#CareerAdvice #TakeTheLeap #ProfessionalDevelopment #MentorshipMatters #UpskillToGrow #BornToTeach
