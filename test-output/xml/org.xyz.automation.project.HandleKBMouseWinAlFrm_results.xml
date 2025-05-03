@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="53.455">
+  <properties />
+  
+  
+            <testcase name="handlealerts" time="6.559" classname="org.xyz.automation.project.HandleKBMouseWinAlFrm" />
+                <testcase name="handleframes" time="46.896" classname="org.xyz.automation.project.HandleKBMouseWinAlFrm" />
+      
+</testsuite>
